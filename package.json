@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "Week21Cohort",
   "private": true,
   "scripts": {
     "build": "turbo run build",
